@@ -218,14 +218,13 @@ export default function Footer() {
             </Typography>
 
             <Typography variant="caption-2" as="p" className="text-gray-900">
-              {FOOTER_DEVELOPER.text}{" "}
               <a
                 href={FOOTER_DEVELOPER.href}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="noopener noreferrer nofollow"
                 className="hover:text-[#373737] transition-colors underline"
               >
-                {FOOTER_DEVELOPER.company}
+                {FOOTER_DEVELOPER.label}
               </a>
             </Typography>
           </div>
