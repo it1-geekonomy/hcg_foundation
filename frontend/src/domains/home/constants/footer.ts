@@ -84,9 +84,8 @@ export const FOOTER_SOCIAL_LINKS = [
 ] as const;
 
 export const FOOTER_DEVELOPER = {
-  text: "Designed & Developed By",
-  company: "Geekonomy",
-  href: "https://thegeekonomy.com/"
+  label: "Designed & Developed By Geekonomy",
+  href: "https://thegeekonomy.com/",
 } as const;
 
 export const FOOTER_LEGAL_LINKS = [
