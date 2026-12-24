@@ -1,3 +1,10 @@
+import { notFound } from "next/navigation";
+
+export default function ApiDocs() {
+  notFound();
+}
+
+/*
 "use client";
 
 import dynamic from "next/dynamic";
@@ -94,3 +101,4 @@ export default function ApiDocs() {
     </div>
   );
 }
+*/
